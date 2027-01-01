@@ -596,6 +596,13 @@ resources:
     logo_alt: The Video Game Library logo
     category: database
 
+  - name: Computer Emuzone
+    description: Spanish-language database of games made in Spain, from the 8-bit golden age onward, with entries, reviews, covers, manuals, maps, interviews, and scanned magazines.
+    url: https://www.computeremuzone.com/
+    logo: assets/logos/computer-emuzone.png
+    logo_alt: Computer Emuzone logo
+    category: database
+
   - name: The Cutting Room Floor (TCRF)
     description: A wiki documenting unused, hidden, and cut content found in video games through datamining and research.
     url: https://tcrf.net
@@ -692,6 +699,13 @@ resources:
     url: https://www.gog.com/en/gog-preservation-program
     logo: assets/logos/gog-preservation-program.png
     logo_alt: GOG Preservation Program logo
+    category: archives
+
+  - name: Z80-Romania
+    description: Archive preserving the history of computers and software made in Romania before 2000, including games and applications by Romanian programmers.
+    url: https://www.z80-romania.ro/
+    logo: assets/logos/z80-romania.ico
+    logo_alt: Z80-Romania logo
     category: archives
 
   - name: Hidden Palace
